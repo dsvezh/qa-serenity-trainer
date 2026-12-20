@@ -2,6 +2,8 @@ QA.GURU AI Workbench - набор инструментов и тренажер �
 
 # QA.GURU AI Workbench
 
+> **In English.** A local AI workbench for QA engineers: a demo shop with tasks, a knowledge base with an MCP server for agents, test artifact generators, AI triage of failed tests and an Allure linter. One command in Docker, cloud models or fully offline with Ollama. Documentation is in Russian.
+
 Локальное рабочее место QA-инженера: учебный интернет-магазин Serenity с заданиями,
 база знаний по документам проекта с MCP-сервером для агентов, генераторы тестовых
 артефактов, ИИ-триаж падений автотестов и стайлгайд Allure с линтером. Всё
